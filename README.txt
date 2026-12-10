@@ -52,4 +52,4 @@ Later changes
   - New setup code: run createDeviceCode again. Devices with the old
     code will ask for the new one.
   - Updated app files: upload the new index.html to GitHub, and in sw.js
-    change VERSION (e.g. stilly-pt-v1 to stilly-pt-v2) so devices update.
+    change VERSION (e.g. stilly-pt-v4 to stilly-pt-v5) so devices update.

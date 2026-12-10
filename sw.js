@@ -1,6 +1,6 @@
 // Stilly Production Tracking: keeps the app available with no signal.
 // Change VERSION whenever index.html is updated so devices pick up the new copy.
-const VERSION = 'stilly-pt-v1';
+const VERSION = 'stilly-pt-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
